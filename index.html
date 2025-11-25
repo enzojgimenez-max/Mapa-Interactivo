@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turismo en Argentina</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>Turismo en Argentina</h1>
+    <p>Explorá las regiones y sus maravillas naturales</p>
+  </header>
+
+  <main>
+    <div class="mapa-container">
+      <img src="maparegiones.jpg" alt="Mapa de Argentina" usemap="#regiones" id="mapa" />
+      
+
+      <map name="regiones">
+        <area shape="poly" coords="125,229,124,184,126,171,113,167,116,145,116,135,105,122,97,114,88,115,74,108,62,113,57,130,59,150,53,162,62,181,66,202,60,219,59,234,74,245,90,252,86,230" href="#" alt="Cuyo" data-region="cuyo" />
+        <area shape="poly" coords="62,235,70,247,91,252,97,260,113,269,132,270,147,276,149,297,151,302,132,297,133,317,144,318,146,326,134,333,130,351,130,362,118,366,109,375,114,387,126,392,129,405,119,414,111,432,102,445,104,465,111,473,115,489,127,498,136,503,147,501,153,504,143,509,109,507,100,472,76,470,69,457,61,453,55,432,64,427,57,348,53,327,52,280,55,247" href="#" alt="Patagonia" data-region="patagonia" />
+        <area shape="poly" coords="89,233,89,247,96,254,103,262,126,268,136,270,146,274,149,288,154,300,161,298,162,269,182,269,199,266,212,260,220,250,230,236,223,227,222,216,209,199,206,182,215,175,215,147,207,139,193,140,204,118,203,107,167,106,163,144,154,140,148,133,136,131,125,131,122,140,119,152,120,167,128,173,127,224,129,231" href="#" alt="Pampeana" data-region="pampeana" />
+        <area shape="poly" coords="159,26,160,52,143,74,165,74,166,106,161,141,154,136,143,130,130,129,123,136,112,129,103,115,94,115,78,111,72,109,70,96,78,92,77,81,73,72,75,65,75,56,90,49,93,33,91,24,110,18,131,17,151,17" href="#" alt="Noroeste" data-region="noroeste" />
+        <area shape="poly" coords="167,106,167,74,142,73,159,51,159,27,221,68,216,80,210,95,228,98,245,100,252,93,266,73,274,76,275,89,271,98,218,144,207,139,196,142,206,106" href="#" alt="Noreste" data-region="noreste" />
+      </map>
+    </div>
+
+    <section id="info-region" class="oculto">
+      <h2 id="titulo-region"></h2>
+      <p id="descripcion-region"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto de Turismo - Enzo ✈️</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+p {
+  margin-top: 5px;
+}
+
+/* Contenedor del mapa */
+.mapa-container {
+  position: relative;
+  display: inline-block;
+  margin: 40px auto;
+}
+
+#mapa {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Capa de resaltado */
+#region-highlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Información de región */
+#info-region {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+#info-region.oculto {
+  display: none;
+}
+
+footer {
+  background: #0077b6;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
